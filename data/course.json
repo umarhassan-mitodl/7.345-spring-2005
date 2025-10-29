@@ -1,0 +1,46 @@
+{
+  "term": "Spring",
+  "year": "2005",
+  "level": [
+    "Undergraduate"
+  ],
+  "topics": [
+    [
+      "Health and Medicine",
+      "Immunology"
+    ],
+    [
+      "Science",
+      "Biology"
+    ]
+  ],
+  "legacy_uid": "00325619-86fd-254f-bb18-e283e9f0e8e8",
+  "instructors": {
+    "content": [
+      "48c6edab-1396-cce0-a024-41fadfd65270"
+    ],
+    "website": "ocw-www"
+  },
+  "course_image": {
+    "content": "9bf9a0a4-53e0-815a-307c-50ada540adf8",
+    "website": "7-345-evolution-of-the-immune-system-spring-2005"
+  },
+  "course_title": "Evolution of the Immune System",
+  "course_description": "In this course, evolutionary pathways that have led to the development of innate and adaptive immunity are analyzed, the conserved and unique features of the immune response from bacteria to higher vertebrates is traced, and factors, such as adaptive changes in pathogens that have shaped the evolution of immune system are identified.\n\nThis course is one of many\u00a0{{% resource_link \"7fbf7dc2-f3fa-4e4c-a8e8-183fabcb5016\" \"Advanced Undergraduate Seminars\" %}} offered by the Biology Department at MIT. These seminars are tailored for students with an interest in using primary research literature to discuss and learn about current biological research in a highly interactive setting.\n",
+  "department_numbers": [
+    "7"
+  ],
+  "extra_course_numbers": "",
+  "primary_course_number": "7.345",
+  "course_image_thumbnail": {
+    "content": "67dc3cac-fa58-d170-7f54-6dc647995832",
+    "website": "7-345-evolution-of-the-immune-system-spring-2005"
+  },
+  "learning_resource_types": [
+    "Written Assignments with Examples"
+  ],
+  "site_uid": "f62d4cbe-64dc-498f-8c76-a6d585a04ce2",
+  "site_short_id": "7.345-spring-2005",
+  "site_url_path": "courses/7-345-evolution-of-the-immune-system-spring-2005",
+  "title": "Course Metadata"
+}
